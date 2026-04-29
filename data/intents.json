@@ -1,0 +1,69 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi",
+        "hello",
+        "hey"
+      ],
+      "responses": [
+        "Welcome to AKS College! How can I assist you today?"
+      ]
+    },
+    {
+      "tag": "courses",
+      "patterns": [
+        "courses",
+        "programs",
+        "what courses"
+      ],
+      "responses": [
+        "AKS College offers:\n- B.Tech (\u20b91,20,000/year)\n- MBA (\u20b990,000/year)\n- BBA (\u20b960,000/year)\n- BCA (\u20b970,000/year)"
+      ]
+    },
+    {
+      "tag": "fees",
+      "patterns": [
+        "fees",
+        "fee structure",
+        "cost"
+      ],
+      "responses": [
+        "Course Fees:\nB.Tech: \u20b91,20,000/year\nMBA: \u20b990,000/year\nBBA: \u20b960,000/year\nBCA: \u20b970,000/year"
+      ]
+    },
+    {
+      "tag": "hostel",
+      "patterns": [
+        "hostel",
+        "hostel fees",
+        "room"
+      ],
+      "responses": [
+        "Hostel Fees at AKS College:\n- Non-AC Room: \u20b950,000/year\n- AC Room: \u20b980,000/year\n- Deluxe AC Room: \u20b91,00,000/year"
+      ]
+    },
+    {
+      "tag": "facilities",
+      "patterns": [
+        "facilities",
+        "infrastructure",
+        "campus"
+      ],
+      "responses": [
+        "AKS College Facilities:\n- Modern Library \ud83d\udcda\n- Gym \ud83c\udfcb\ufe0f\n- Football Ground \u26bd\n- Computer Labs \ud83d\udcbb\n- WiFi Campus \ud83c\udf10"
+      ]
+    },
+    {
+      "tag": "admission",
+      "patterns": [
+        "admission",
+        "apply"
+      ],
+      "responses": [
+        "You can apply online through AKS College official website or visit campus for offline admission."
+      ]
+    }
+  ]
+}
